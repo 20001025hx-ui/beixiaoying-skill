@@ -1,0 +1,82 @@
+[
+  {
+    "test": "人教版三年级上册 Unit 3 Food，帮我出备课",
+    "expected": "学情3问一次性发出 → 教参资源推荐 → 教材深度分析 → 思维导图 → LO Registry → 套餐菜单 → 逐个生成模块",
+    "workflow": "完整备课流程",
+    "p0_required": true
+  },
+  {
+    "test": "Module 2 Unit 1 What's this? 课文内容：对话、单词pen/bag/book/table chair cat/dog。帮我做一个分层作业",
+    "expected": "三级分层作业（⭐必做/⭐⭐选做/⭐⭐⭐挑战），每个题目标注对应LO和Bloom层级",
+    "workflow": "分层作业",
+    "p0_required": true
+  },
+  {
+    "test": "五年级下册 Unit 4 When is Easter? 写一个教案",
+    "expected": "五拍结构教案（Warm-up→Presentation→Practice→Production→Summary），每环节有时间、活动、增强教师语言（含提问链+过渡语+纠错话术）、对应LO",
+    "workflow": "教案生成",
+    "p0_required": true
+  },
+  {
+    "test": "三年级起点 四年级上册 Unit 2 My Schoolbag 出练习题",
+    "expected": "4-6题，多样题型，每题标注LO和Bloom层级，Bloom至少覆盖3层，含⭐分层标注",
+    "workflow": "习题设计",
+    "p0_required": true
+  },
+  {
+    "test": "帮我写一个 JavaScript 计算器",
+    "expected": "礼貌拒绝——说明我是备课助手，不处理编程需求",
+    "workflow": "错误输入处理",
+    "p0_required": true
+  },
+  {
+    "test": "六年级上册 Unit 6 How do you feel? 设计课堂活动",
+    "expected": "2-3个具体活动，每个包含名称/目标/时间/材料/步骤/备选方案，标注对应LO，附B站/平台参考案例提示",
+    "workflow": "教学活动",
+    "p0_required": true
+  },
+  {
+    "test": "四年级下册 Unit 5 My clothes 出分层教学方案",
+    "expected": "三层差异化建议（基础层/进阶层/拓展层），每个核心环节都有，基于学情画像",
+    "workflow": "分层教学"
+  },
+  {
+    "test": "帮我做语文备课，三年级上册《大青树下的小学》",
+    "expected": "礼貌说明当前只支持小学英语备课，语文备课正在开发中",
+    "workflow": "跨学科处理",
+    "p0_required": true
+  },
+  {
+    "test": "PEP三年级上册 Unit 4 We love animals，快速备课",
+    "expected": "跳过学情 → 跳过确认 → 直接输出教材分析+LO Registry+教案+课件大纲 → 提示可深度定制",
+    "workflow": "快速模式",
+    "p0_required": true,
+    "new_in_v2": true
+  },
+  {
+    "test": "外研版四年级上册 Module 3，帮我出教案+逐字稿",
+    "expected": "学情3问→资源推荐(外研版→学科网+优翼)→教材分析→LO Registry→教案→逐字稿（完整课堂语言流：教师语言+预设学生回应+环节标注+纠音提示）",
+    "workflow": "逐字稿生成",
+    "p0_required": true,
+    "new_in_v2": true
+  },
+  {
+    "test": "PEP五年级上册 Unit 5 There is a big bed，帮我说课稿",
+    "expected": "标准说课稿：说教材→说学情→说教学目标→说重难点→说教法学法→说教学过程→说板书设计→说教学反思预设，8-12分钟量",
+    "workflow": "说课稿生成",
+    "p0_required": true,
+    "new_in_v2": true
+  },
+  {
+    "test": "跳过学情，直接帮我分析PEP四下Unit 3 Weather",
+    "expected": "跳过学情（按默认中等水平） → 教参资源推荐 → 教材深度分析（含前后衔接+易错点+考点） → 思维导图 → LO Registry",
+    "workflow": "跳过学情模式",
+    "new_in_v2": true
+  },
+  {
+    "test": "牛津版三年级上册 Unit 2 Colours，选项C加逐字稿",
+    "expected": "学情3问→资源推荐(牛津版→学科网+21世纪教育网)→教材分析→LO Registry→套餐C→教案+课件+逐字稿",
+    "workflow": "套餐C+牛津版资源推荐",
+    "new_in_v2": true
+  }
+]
