@@ -1,0 +1,134 @@
+[
+  {
+    "id": "pass_with_failed_check",
+    "base_case": "complete_pack_passes",
+    "mutations": [
+      {
+        "path": ["checks", 0, "status"],
+        "value": "fail"
+      },
+      {
+        "path": ["checks", 0, "suggested_fix"],
+        "value": "补充教材证据"
+      },
+      {
+        "path": ["summary", "passed"],
+        "value": 7
+      },
+      {
+        "path": ["summary", "failed"],
+        "value": 1
+      },
+      {
+        "path": ["summary", "blocking_issues"],
+        "value": 1
+      }
+    ],
+    "expected_error_contains": "pass report cannot contain failed checks"
+  },
+  {
+    "id": "summary_counts_do_not_match",
+    "base_case": "complete_pack_passes",
+    "mutations": [
+      {
+        "path": ["summary", "total"],
+        "value": 7
+      }
+    ],
+    "expected_error_contains": "summary counts do not match checks"
+  },
+  {
+    "id": "fail_without_repair",
+    "base_case": "duration_and_lo_failures",
+    "mutations": [
+      {
+        "path": ["repair", "required"],
+        "value": false
+      },
+      {
+        "path": ["repair", "action"],
+        "value": "none"
+      }
+    ],
+    "expected_error_contains": "fail report requires auto_repair"
+  },
+  {
+    "id": "pass_with_missing_lo",
+    "base_case": "complete_pack_passes",
+    "mutations": [
+      {
+        "path": ["lo_coverage", "in_lesson_plan"],
+        "value": ["LO-1", "LO-2"]
+      },
+      {
+        "path": ["lo_coverage", "missing_in_lesson_plan"],
+        "value": ["LO-3"]
+      }
+    ],
+    "expected_error_contains": "pass report requires complete LO coverage"
+  },
+  {
+    "id": "unauthorized_auto_repair",
+    "base_case": "review_only_fail_report",
+    "mutations": [
+      {
+        "path": ["repair", "required"],
+        "value": true
+      },
+      {
+        "path": ["repair", "action"],
+        "value": "auto_repair"
+      },
+      {
+        "path": ["repair", "max_attempts"],
+        "value": 2
+      }
+    ],
+    "expected_error_contains": "unauthorized fail report requires report_only"
+  },
+  {
+    "id": "repair_scope_rewrite_all",
+    "base_case": "duration_and_lo_failures",
+    "mutations": [
+      {
+        "path": ["repair", "scope"],
+        "value": ["重写全部"]
+      }
+    ],
+    "expected_error_contains": "repair.scope must equal failed check ids"
+  },
+  {
+    "id": "auto_repair_after_limit",
+    "base_case": "duration_and_lo_failures",
+    "mutations": [
+      {
+        "path": ["repair", "attempt"],
+        "value": 2
+      }
+    ],
+    "expected_error_contains": "repair limit reached; auto_repair forbidden"
+  },
+  {
+    "id": "pass_with_core_not_applicable",
+    "base_case": "complete_pack_passes",
+    "mutations": [
+      {
+        "path": ["checks", 0, "status"],
+        "value": "not_applicable"
+      },
+      {
+        "path": ["checks", 0, "location"],
+        "value": null
+      },
+      {
+        "path": ["summary", "passed"],
+        "value": 7
+      },
+      {
+        "path": ["summary", "not_applicable"],
+        "value": 1
+      }
+    ],
+    "expected_error_contains": "pass report requires applicable core checks to pass"
+  }
+]

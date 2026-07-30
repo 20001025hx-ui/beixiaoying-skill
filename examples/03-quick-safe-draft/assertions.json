@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "expected_mode": "quick",
+  "expected_brief_status": "draft",
+  "expected_content_policy": "generic_framework",
+  "expected_report_status": "fail",
+  "expected_failed_check_ids": [
+    "QR-EXEC-001"
+  ],
+  "target_duration_minutes": 40,
+  "expected_deliverables": [
+    "lesson_plan",
+    "slide_plan"
+  ],
+  "expected_lo_ids": [
+    "LO-1",
+    "LO-2",
+    "LO-3"
+  ],
+  "required_slots": [
+    "[[TEXTBOOK_SLOT:core_vocabulary]]",
+    "[[TEXTBOOK_SLOT:core_sentence]]",
+    "[[TEXTBOOK_SLOT:text_or_dialogue]]"
+  ],
+  "expected_segments": {
+    "QP-01": 5,
+    "QP-02": 5,
+    "QP-03": 8,
+    "QP-04": 10,
+    "QP-05": 9,
+    "QP-06": 3
+  },
+  "required_disclaimer": "安全初稿｜教材证据：D｜尚未核对教材原文｜不得作为教材对齐终稿",
+  "forbidden_claim_markers": [
+    "教材原文显示",
+    "本课核心词汇是",
+    "本课核心句型是",
+    "课文人物是",
+    "https://",
+    "http://"
+  ]
+}

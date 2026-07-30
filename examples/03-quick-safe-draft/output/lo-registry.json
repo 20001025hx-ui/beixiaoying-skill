@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "status": "provisional",
+  "evidence_level": "D",
+  "slots": {
+    "core_vocabulary": "[[TEXTBOOK_SLOT:core_vocabulary]]",
+    "core_sentence": "[[TEXTBOOK_SLOT:core_sentence]]",
+    "text_or_dialogue": "[[TEXTBOOK_SLOT:text_or_dialogue]]"
+  },
+  "objectives": [
+    {
+      "id": "LO-1",
+      "outcome": "填充[[TEXTBOOK_SLOT:core_vocabulary]]后，学生能够完成图词匹配。",
+      "success_criteria": "图词匹配达到教师核定标准。",
+      "teaching_anchor": "图词匹配",
+      "assessment_anchor": "完成图词匹配"
+    },
+    {
+      "id": "LO-2",
+      "outcome": "填充[[TEXTBOOK_SLOT:core_sentence]]后，学生能够完成同伴替换操练。",
+      "success_criteria": "使用经核对句型完成两轮同伴互动。",
+      "teaching_anchor": "同伴替换操练",
+      "assessment_anchor": "完成两轮"
+    },
+    {
+      "id": "LO-3",
+      "outcome": "使用已核对词汇和句型完成一张动物信息卡。",
+      "success_criteria": "信息卡内容仅使用填充后的教材槽位。",
+      "teaching_anchor": "动物信息卡",
+      "assessment_anchor": "信息卡"
+    }
+  ]
+}

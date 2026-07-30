@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "01-full-pack",
+  "target_language": {
+    "question": "What do you do on Saturdays?",
+    "answer_frame": "I usually / often / sometimes ...",
+    "frequency_words": [
+      "usually",
+      "often",
+      "sometimes"
+    ]
+  },
+  "objectives": [
+    {
+      "id": "LO-1",
+      "outcome": "学生能够从演示对话中识别 usually、often、sometimes，并判断其在完整句中的位置。",
+      "success_criteria": "频率副词辨认与排序任务至少完成4/5。",
+      "semantic_anchors": [
+        "usually",
+        "often",
+        "sometimes"
+      ],
+      "teaching_evidence": [
+        "文本标注",
+        "频率阶梯排序",
+        "句子重组"
+      ],
+      "assessment_evidence": [
+        "worksheet A",
+        "worksheet B"
+      ]
+    },
+    {
+      "id": "LO-2",
+      "outcome": "学生能够使用核心问句和至少两个频率表达完成三轮同伴问答。",
+      "success_criteria": "问句正确、回答完整、包含两个不同频率词，四项观察指标达到3项。",
+      "semantic_anchors": [
+        "三轮",
+        "Ask three times",
+        "两个不同"
+      ],
+      "teaching_evidence": [
+        "替换操练",
+        "同伴信息差"
+      ],
+      "assessment_evidence": [
+        "pair-talk checklist",
+        "worksheet C"
+      ]
+    },
+    {
+      "id": "LO-3",
+      "outcome": "学生能够用3至4句话转述同伴的周六活动，并指出一处相同或不同。",
+      "success_criteria": "活动信息准确、至少一个频率词、包含一处比较，三项达到3项。",
+      "semantic_anchors": [
+        "3 至 4 句话",
+        "一处相同",
+        "one thing that is the same or different"
+      ],
+      "teaching_evidence": [
+        "同伴记录",
+        "全班汇报"
+      ],
+      "assessment_evidence": [
+        "worksheet D",
+        "分层作业"
+      ]
+    }
+  ]
+}

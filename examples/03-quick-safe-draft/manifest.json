@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "kind": "quick_safe_draft",
+  "example_id": "03-quick-safe-draft",
+  "title": "快速备课安全初稿",
+  "description": "只有版本、年级和单元标题时生成不猜教材的40分钟通用框架，并由质量门阻止正式导出。",
+  "input_files": [
+    "input/user-request.md"
+  ],
+  "output_files": [
+    "output/lesson-brief.json",
+    "output/evidence-ledger.md",
+    "output/lo-registry.json",
+    "output/lesson-plan.md",
+    "output/slides-outline.md",
+    "output/quality-report.json"
+  ],
+  "support_files": [
+    "README.md",
+    "assertions.json"
+  ],
+  "deliverable_files": {
+    "lesson_plan": "output/lesson-plan.md",
+    "slide_plan": "output/slides-outline.md"
+  }
+}

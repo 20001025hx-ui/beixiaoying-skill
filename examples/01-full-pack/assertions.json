@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "expected_mode": "full",
+  "expected_brief_status": "ready",
+  "expected_content_policy": "textbook_aligned",
+  "expected_report_status": "pass",
+  "target_duration_minutes": 40,
+  "expected_deliverables": [
+    "lesson_plan",
+    "slide_plan",
+    "teacher_script",
+    "exercises",
+    "differentiation",
+    "homework"
+  ],
+  "expected_lo_ids": [
+    "LO-1",
+    "LO-2",
+    "LO-3"
+  ],
+  "expected_segments": {
+    "LP-01": 4,
+    "LP-02": 7,
+    "LP-03": 9,
+    "LP-04": 12,
+    "LP-05": 5,
+    "LP-06": 3
+  },
+  "lo_required_in_files": {
+    "LO-1": [
+      "output/lesson-plan.md",
+      "output/slides-outline.md",
+      "output/worksheet.md",
+      "output/teacher-script.md"
+    ],
+    "LO-2": [
+      "output/lesson-plan.md",
+      "output/slides-outline.md",
+      "output/worksheet.md",
+      "output/homework.md",
+      "output/teacher-script.md"
+    ],
+    "LO-3": [
+      "output/lesson-plan.md",
+      "output/slides-outline.md",
+      "output/worksheet.md",
+      "output/homework.md",
+      "output/teacher-script.md"
+    ]
+  },
+  "required_phrases": {
+    "output/lesson-plan.md": [
+      "What do you do on Saturdays?",
+      "I usually / often / sometimes ..."
+    ],
+    "output/slides-outline.md": [
+      "What do you do on Saturdays?",
+      "usually — often — sometimes"
+    ],
+    "output/worksheet.md": [
+      "What do you do on Saturdays?",
+      "LO-1",
+      "LO-2",
+      "LO-3"
+    ],
+    "output/teacher-script.md": [
+      "What do you do on Saturdays?",
+      "I usually / often / sometimes ..."
+    ]
+  },
+  "forbidden_markers": [
+    "TODO",
+    "TBD",
+    "待补充",
+    "C:\\Users\\"
+  ]
+}

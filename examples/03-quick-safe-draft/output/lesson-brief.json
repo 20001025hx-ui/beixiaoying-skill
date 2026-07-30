@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "mode": "quick",
+  "status": "draft",
+  "content_policy": "generic_framework",
+  "subject": "小学英语",
+  "grade": "三年级",
+  "textbook": {
+    "publisher": "PEP 人教版",
+    "edition": null,
+    "volume": "上册"
+  },
+  "lesson_scope": {
+    "unit": "Unit 4 We love animals",
+    "part": null,
+    "period": null,
+    "topic": "We love animals"
+  },
+  "duration_minutes": 40,
+  "lesson_type": "unknown",
+  "class_profile": {
+    "source": "default",
+    "level": "intermediate",
+    "weaknesses": [],
+    "support_needs": [],
+    "extension_needs": [],
+    "class_tone": "unknown"
+  },
+  "equipment": [],
+  "teacher_context": "unknown",
+  "deliverables": [
+    "lesson_plan",
+    "slide_plan"
+  ],
+  "evidence": [
+    {
+      "level": "A",
+      "source_type": "user_material",
+      "scope_type": "task_metadata",
+      "scope": "教材版本、年级、册别、单元名称、40分钟和交付物",
+      "citation": "input/user-request.md",
+      "verified": true
+    },
+    {
+      "level": "D",
+      "source_type": "unverified",
+      "scope_type": "textbook_content",
+      "scope": "具体课文、词汇、句型、人物和课时结构",
+      "citation": null,
+      "verified": false
+    }
+  ],
+  "assumptions": [
+    "班级暂按中等水平",
+    "不依赖投影、白板、打印材料或联网资源",
+    "当前只生成通用结构初稿，不断言教材具体内容"
+  ],
+  "open_questions": [
+    "可上传教材原文、图片或PDF，以填充教材槽位并升级为教材对齐版本"
+  ]
+}

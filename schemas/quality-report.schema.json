@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/20001025hx-ui/beixiaoying-skill/schemas/quality-report.schema.json",
+  "title": "备小英 QualityReport",
+  "description": "独立 Reviewer 对备课候选包执行质量门后产生的结构化报告。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "lesson_brief_status",
+    "report_status",
+    "repair_authorized",
+    "deliverables_checked",
+    "target_duration_minutes",
+    "planned_duration_minutes",
+    "checks",
+    "lo_coverage",
+    "summary",
+    "repair",
+    "reviewer_notes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "lesson_brief_status": {
+      "enum": ["draft", "ready", "blocked"]
+    },
+    "report_status": {
+      "enum": ["pass", "fail", "blocked"]
+    },
+    "repair_authorized": {
+      "type": "boolean"
+    },
+    "deliverables_checked": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "lesson_plan",
+          "slide_plan",
+          "pptx",
+          "teacher_script",
+          "exercises",
+          "activities",
+          "differentiation",
+          "homework",
+          "speech",
+          "review_report",
+          "teaching_pack"
+        ]
+      }
+    },
+    "target_duration_minutes": {
+      "type": "integer",
+      "minimum": 20,
+      "maximum": 120
+    },
+    "planned_duration_minutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 180
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "category",
+          "severity",
+          "status",
+          "location",
+          "rule",
+          "evidence",
+          "suggested_fix"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "enum": [
+              "evidence",
+              "duration",
+              "lo_alignment",
+              "assessment_alignment",
+              "class_profile",
+              "executability",
+              "deliverable_completeness",
+              "factual_consistency"
+            ]
+          },
+          "severity": {
+            "enum": ["critical", "high", "medium", "low"]
+          },
+          "status": {
+            "enum": ["pass", "fail", "not_applicable"]
+          },
+          "location": {
+            "type": ["string", "null"]
+          },
+          "rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "suggested_fix": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    },
+    "lo_coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "registry",
+        "in_lesson_plan",
+        "assessment_required",
+        "in_assessment",
+        "missing_in_lesson_plan",
+        "missing_in_assessment",
+        "unknown_references"
+      ],
+      "properties": {
+        "registry": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "in_lesson_plan": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "assessment_required": {
+          "type": "boolean"
+        },
+        "in_assessment": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "missing_in_lesson_plan": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "missing_in_assessment": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "unknown_references": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total",
+        "passed",
+        "failed",
+        "not_applicable",
+        "blocking_issues"
+      ],
+      "properties": {
+        "total": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "passed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "failed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "not_applicable": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "blocking_issues": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "repair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required",
+        "action",
+        "scope",
+        "max_attempts",
+        "attempt"
+      ],
+      "properties": {
+        "required": {
+          "type": "boolean"
+        },
+        "action": {
+          "enum": ["none", "auto_repair", "report_only", "user_input"]
+        },
+        "scope": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "max_attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "attempt": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        }
+      }
+    },
+    "reviewer_notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

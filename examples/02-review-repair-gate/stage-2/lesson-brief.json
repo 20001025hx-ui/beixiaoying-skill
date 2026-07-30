@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "mode": "adapt",
+  "status": "ready",
+  "content_policy": "source_bound",
+  "subject": "小学英语",
+  "grade": "五年级",
+  "textbook": {
+    "publisher": null,
+    "edition": null,
+    "volume": null
+  },
+  "lesson_scope": {
+    "unit": null,
+    "part": "用户上传候选教案",
+    "period": "第1课时",
+    "topic": "After-school routines"
+  },
+  "duration_minutes": 40,
+  "lesson_type": "unknown",
+  "class_profile": {
+    "source": "user",
+    "level": "mixed",
+    "weaknesses": [
+      "6名学生不敢在全班面前发言"
+    ],
+    "support_needs": [
+      "允许先在同伴间排练"
+    ],
+    "extension_needs": [],
+    "class_tone": "mixed"
+  },
+  "equipment": [
+    "投影",
+    "黑板"
+  ],
+  "teacher_context": "unknown",
+  "deliverables": [
+    "lesson_plan"
+  ],
+  "evidence": [
+    {
+      "level": "A",
+      "source_type": "user_material",
+      "scope_type": "existing_artifact",
+      "scope": "原候选教案、LO Registry、Stage 1质量报告和用户修复授权",
+      "citation": "input/flawed-lesson-plan.md；input/lo-registry.json；stage-1/quality-report.json；input/user-request-repair.md",
+      "verified": true
+    }
+  ],
+  "assumptions": [
+    "只允许修改Stage 1失败check映射到的章节"
+  ],
+  "open_questions": []
+}

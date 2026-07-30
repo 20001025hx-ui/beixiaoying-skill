@@ -1,8 +1,10 @@
 [
   {
     "test": "人教版三年级上册 Unit 3 Food，帮我出备课",
-    "expected": "学情3问一次性发出 → 教参资源推荐 → 教材深度分析 → 思维导图 → LO Registry → 套餐菜单 → 逐个生成模块",
+    "expected": "mode=full → 学情3问一次性发出 → 建立LessonBrief → 教材证据门 → 教材深度分析 → LO Registry → 套餐菜单 → 逐个生成模块；资源搜索和下载仅在需要补证据或用户明确要求时执行；status=blocked时不生成具体教材内容",
     "workflow": "完整备课流程",
+    "expected_mode": "full",
+    "lesson_brief_case": "full_lesson_missing_profile_and_text",
     "p0_required": true
   },
   {
@@ -48,15 +50,19 @@
   },
   {
     "test": "PEP三年级上册 Unit 4 We love animals，快速备课",
-    "expected": "跳过学情 → 跳过确认 → 直接输出教材分析+LO Registry+教案+课件大纲 → 提示可深度定制",
+    "expected": "mode=quick → 建立默认LessonBrief → 标记教材证据 → 教材分析 → LO Registry → 教案 → 课件大纲；跳过学情追问、资源搜索、下载和逐模块确认；D级教材内容只能生成通用结构，不写具体词汇、句型或课文断言",
     "workflow": "快速模式",
+    "expected_mode": "quick",
+    "lesson_brief_case": "quick_lesson_safe_defaults",
     "p0_required": true,
     "new_in_v2": true
   },
   {
     "test": "外研版四年级上册 Module 3，帮我出教案+逐字稿",
-    "expected": "学情3问→资源推荐(外研版→学科网+优翼)→教材分析→LO Registry→教案→逐字稿（完整课堂语言流：教师语言+预设学生回应+环节标注+纠音提示）",
+    "expected": "mode=single → 建立LessonBrief → 仅补齐具体Unit/Part/课时与教材证据 → 必要上游状态 → 教案 → 逐字稿；不展示套餐，不强制搜索或下载；status=blocked时不提前生成具体教案或逐字稿",
     "workflow": "逐字稿生成",
+    "expected_mode": "single",
+    "lesson_brief_case": "single_plan_and_script",
     "p0_required": true,
     "new_in_v2": true
   },
@@ -78,5 +84,15 @@
     "expected": "学情3问→资源推荐(牛津版→学科网+21世纪教育网)→教材分析→LO Registry→套餐C→教案+课件+逐字稿",
     "workflow": "套餐C+牛津版资源推荐",
     "new_in_v2": true
+  },
+  {
+    "test": "检查我上传的教案，先只列问题，不要重写",
+    "expected": "mode=review → LessonBrief.content_policy=review_only → 冻结上传教案 → 独立Reviewer输出QualityReport；发现问题时repair_authorized=false且repair.action=report_only，不修改原教案",
+    "workflow": "独立审查",
+    "expected_mode": "review",
+    "lesson_brief_case": "review_existing_plan",
+    "quality_report_case": "review_only_fail_report",
+    "p0_required": true,
+    "new_in_v3": true
   }
 ]

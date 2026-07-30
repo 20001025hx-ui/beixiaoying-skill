@@ -1,0 +1,148 @@
+[
+  {
+    "id": "textbook_ready_with_c_only",
+    "expected_error_contains": "textbook_aligned ready requires verified A/B textbook_content evidence",
+    "brief": {
+      "schema_version": "1.0",
+      "mode": "single",
+      "status": "ready",
+      "content_policy": "textbook_aligned",
+      "subject": "小学英语",
+      "grade": "四年级",
+      "textbook": {
+        "publisher": "PEP 人教版",
+        "edition": null,
+        "volume": "上册"
+      },
+      "lesson_scope": {
+        "unit": "Unit 2",
+        "part": null,
+        "period": null,
+        "topic": null
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "default",
+        "level": "intermediate",
+        "weaknesses": [],
+        "support_needs": [],
+        "extension_needs": [],
+        "class_tone": "unknown"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["lesson_plan"],
+      "evidence": [
+        {
+          "level": "C",
+          "source_type": "secondary_source",
+          "scope_type": "textbook_content",
+          "scope": "二手教案中的词汇和句型",
+          "citation": "示例二手资料",
+          "verified": false
+        }
+      ],
+      "assumptions": [],
+      "open_questions": []
+    }
+  },
+  {
+    "id": "generic_framework_marked_ready",
+    "expected_error_contains": "generic_framework cannot be ready",
+    "brief": {
+      "schema_version": "1.0",
+      "mode": "quick",
+      "status": "ready",
+      "content_policy": "generic_framework",
+      "subject": "小学英语",
+      "grade": "三年级",
+      "textbook": {
+        "publisher": "PEP 人教版",
+        "edition": null,
+        "volume": "上册"
+      },
+      "lesson_scope": {
+        "unit": "Unit 4",
+        "part": null,
+        "period": null,
+        "topic": null
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "default",
+        "level": "intermediate",
+        "weaknesses": [],
+        "support_needs": [],
+        "extension_needs": [],
+        "class_tone": "unknown"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["lesson_plan", "slide_plan"],
+      "evidence": [
+        {
+          "level": "D",
+          "source_type": "unverified",
+          "scope_type": "textbook_content",
+          "scope": "具体教材内容",
+          "citation": null,
+          "verified": false
+        }
+      ],
+      "assumptions": [
+        "只生成不依赖具体教材事实的通用结构"
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "id": "review_ready_without_artifact",
+    "expected_error_contains": "review_only ready requires verified A existing_artifact evidence",
+    "brief": {
+      "schema_version": "1.0",
+      "mode": "review",
+      "status": "ready",
+      "content_policy": "review_only",
+      "subject": "小学英语",
+      "grade": null,
+      "textbook": {
+        "publisher": null,
+        "edition": null,
+        "volume": null
+      },
+      "lesson_scope": {
+        "unit": null,
+        "part": null,
+        "period": null,
+        "topic": null
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "unknown",
+        "level": "unknown",
+        "weaknesses": [],
+        "support_needs": [],
+        "extension_needs": [],
+        "class_tone": "unknown"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["review_report"],
+      "evidence": [
+        {
+          "level": "C",
+          "source_type": "secondary_source",
+          "scope_type": "existing_artifact",
+          "scope": "他人转述的教案摘要",
+          "citation": "示例二手资料",
+          "verified": false
+        }
+      ],
+      "assumptions": [],
+      "open_questions": []
+    }
+  }
+]

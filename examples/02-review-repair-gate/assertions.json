@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "expected_failed_check_ids": [
+    "QR-DURATION-001",
+    "QR-LO-001",
+    "QR-ASSESS-001"
+  ],
+  "expected_lo_ids": [
+    "LO-1",
+    "LO-2",
+    "LO-3"
+  ],
+  "original_duration_minutes": 44,
+  "repaired_duration_minutes": 40,
+  "original_los_in_plan": [
+    "LO-1",
+    "LO-2"
+  ],
+  "repaired_los_in_plan": [
+    "LO-1",
+    "LO-2",
+    "LO-3"
+  ],
+  "original_los_in_assessment": [
+    "LO-1"
+  ],
+  "repaired_los_in_assessment": [
+    "LO-1",
+    "LO-2",
+    "LO-3"
+  ],
+  "allowed_changed_sections": [
+    "RP-02",
+    "RP-03",
+    "RP-04",
+    "RP-05"
+  ],
+  "required_unchanged_sections": [
+    "__preamble__",
+    "RP-01"
+  ],
+  "required_language": [
+    "What do you do after school?",
+    "I usually ..."
+  ]
+}

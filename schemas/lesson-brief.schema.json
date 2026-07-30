@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/20001025hx-ui/beixiaoying-skill/schemas/lesson-brief.schema.json",
+  "title": "备小英 LessonBrief",
+  "description": "所有生成、改写与审查模块共享的最小任务状态。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "mode",
+    "status",
+    "content_policy",
+    "subject",
+    "grade",
+    "textbook",
+    "lesson_scope",
+    "duration_minutes",
+    "lesson_type",
+    "class_profile",
+    "equipment",
+    "teacher_context",
+    "deliverables",
+    "evidence",
+    "assumptions",
+    "open_questions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "mode": {
+      "enum": ["full", "quick", "single", "adapt", "review"]
+    },
+    "status": {
+      "enum": ["draft", "ready", "blocked"]
+    },
+    "content_policy": {
+      "enum": [
+        "textbook_aligned",
+        "generic_framework",
+        "source_bound",
+        "review_only"
+      ]
+    },
+    "subject": {
+      "const": "小学英语"
+    },
+    "grade": {
+      "type": ["string", "null"]
+    },
+    "textbook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["publisher", "edition", "volume"],
+      "properties": {
+        "publisher": {
+          "type": ["string", "null"]
+        },
+        "edition": {
+          "type": ["string", "null"]
+        },
+        "volume": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "lesson_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit", "part", "period", "topic"],
+      "properties": {
+        "unit": {
+          "type": ["string", "null"]
+        },
+        "part": {
+          "type": ["string", "null"]
+        },
+        "period": {
+          "type": ["string", "null"]
+        },
+        "topic": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "duration_minutes": {
+      "type": "integer",
+      "minimum": 20,
+      "maximum": 120,
+      "default": 40
+    },
+    "lesson_type": {
+      "enum": [
+        "new_lesson",
+        "review_lesson",
+        "public_demo",
+        "unit_overview",
+        "unknown"
+      ]
+    },
+    "class_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "level",
+        "weaknesses",
+        "support_needs",
+        "extension_needs",
+        "class_tone"
+      ],
+      "properties": {
+        "source": {
+          "enum": ["user", "previous", "default", "unknown"]
+        },
+        "level": {
+          "enum": ["beginner", "mixed", "intermediate", "advanced", "unknown"]
+        },
+        "weaknesses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "support_needs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "extension_needs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "class_tone": {
+          "enum": ["quiet", "active", "mixed", "unknown"]
+        }
+      }
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "teacher_context": {
+      "enum": ["novice", "experienced", "open_class", "unknown"]
+    },
+    "deliverables": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "lesson_plan",
+          "slide_plan",
+          "pptx",
+          "teacher_script",
+          "exercises",
+          "activities",
+          "differentiation",
+          "homework",
+          "speech",
+          "review_report",
+          "teaching_pack"
+        ]
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "level",
+          "source_type",
+          "scope_type",
+          "scope",
+          "citation",
+          "verified"
+        ],
+        "properties": {
+          "level": {
+            "enum": ["A", "B", "C", "D"]
+          },
+          "source_type": {
+            "enum": [
+              "user_material",
+              "official_source",
+              "secondary_source",
+              "unverified"
+            ]
+          },
+          "scope_type": {
+            "enum": [
+              "task_metadata",
+              "textbook_content",
+              "class_profile",
+              "curriculum_standard",
+              "existing_artifact"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "citation": {
+            "type": ["string", "null"]
+          },
+          "verified": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    }
+  }
+}

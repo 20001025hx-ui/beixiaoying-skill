@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "kind": "full_pack",
+  "example_id": "01-full-pack",
+  "title": "A Helpful Saturday 完整备课包",
+  "description": "基于仓库自编演示文本和用户提供的班级画像，生成并审查一节40分钟五年级英语课。",
+  "input_files": [
+    "input/user-request.md",
+    "input/source-material.md",
+    "input/class-profile.json"
+  ],
+  "output_files": [
+    "output/lesson-brief.json",
+    "output/evidence-ledger.md",
+    "output/lo-registry.json",
+    "output/lesson-plan.md",
+    "output/slides-outline.md",
+    "output/worksheet.md",
+    "output/differentiation.md",
+    "output/homework.md",
+    "output/teacher-script.md",
+    "output/quality-report.json"
+  ],
+  "support_files": [
+    "README.md",
+    "assertions.json"
+  ],
+  "deliverable_files": {
+    "lesson_plan": "output/lesson-plan.md",
+    "slide_plan": "output/slides-outline.md",
+    "teacher_script": "output/teacher-script.md",
+    "exercises": "output/worksheet.md",
+    "differentiation": "output/differentiation.md",
+    "homework": "output/homework.md"
+  }
+}

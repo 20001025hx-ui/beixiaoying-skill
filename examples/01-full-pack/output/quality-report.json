@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "lesson_brief_status": "ready",
+  "report_status": "pass",
+  "repair_authorized": false,
+  "deliverables_checked": [
+    "lesson_plan",
+    "slide_plan",
+    "teacher_script",
+    "exercises",
+    "differentiation",
+    "homework"
+  ],
+  "target_duration_minutes": 40,
+  "planned_duration_minutes": 40,
+  "checks": [
+    {
+      "id": "QR-EVIDENCE-001",
+      "category": "evidence",
+      "severity": "critical",
+      "status": "pass",
+      "location": "output/evidence-ledger.md",
+      "rule": "具体教学内容必须由A/B级textbook_content证据覆盖",
+      "evidence": "核心问答、活动词组和人物信息均来自input/source-material.md，证据等级A",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-DURATION-001",
+      "category": "duration",
+      "severity": "high",
+      "status": "pass",
+      "location": "output/lesson-plan.md",
+      "rule": "环节时间之和必须等于目标时长",
+      "evidence": "4+7+9+12+5+3=40",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-LO-001",
+      "category": "lo_alignment",
+      "severity": "high",
+      "status": "pass",
+      "location": "output/lesson-plan.md",
+      "rule": "每个LO必须进入教学过程且不得引用未知LO",
+      "evidence": "LO-1、LO-2、LO-3均在教学环节中出现，无未知引用",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-ASSESS-001",
+      "category": "assessment_alignment",
+      "severity": "high",
+      "status": "pass",
+      "location": "output/worksheet.md 与 output/homework.md",
+      "rule": "每个LO必须有对应评价证据",
+      "evidence": "LO-1由worksheet A/B评价，LO-2由pair-talk checklist和worksheet C评价，LO-3由worksheet D和分层作业评价",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-CLASS-001",
+      "category": "class_profile",
+      "severity": "medium",
+      "status": "pass",
+      "location": "output/differentiation.md",
+      "rule": "学情弱项、支持需求和拓展需求必须在活动中可见",
+      "evidence": "设置指读句框、同伴预演、非公开回应和提前完成者比较任务",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-EXEC-001",
+      "category": "executability",
+      "severity": "medium",
+      "status": "pass",
+      "location": "output/lesson-plan.md",
+      "rule": "每个活动必须包含教师指令、学生动作、时间、材料和检查方式",
+      "evidence": "LP-01至LP-06均包含完整执行信息，并提供无打印替代方案",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-DELIVERABLE-001",
+      "category": "deliverable_completeness",
+      "severity": "high",
+      "status": "pass",
+      "location": "output/",
+      "rule": "LessonBrief要求的交付物必须全部存在",
+      "evidence": "教案、课件大纲、逐字稿、练习、分层支持和分层作业均已生成",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-FACT-001",
+      "category": "factual_consistency",
+      "severity": "critical",
+      "status": "pass",
+      "location": "跨交付物",
+      "rule": "核心问答、人物、活动词组和LO引用必须一致",
+      "evidence": "所有交付物均限定在A Helpful Saturday的语言范围内，LO引用一致",
+      "suggested_fix": null
+    }
+  ],
+  "lo_coverage": {
+    "registry": [
+      "LO-1",
+      "LO-2",
+      "LO-3"
+    ],
+    "in_lesson_plan": [
+      "LO-1",
+      "LO-2",
+      "LO-3"
+    ],
+    "assessment_required": true,
+    "in_assessment": [
+      "LO-1",
+      "LO-2",
+      "LO-3"
+    ],
+    "missing_in_lesson_plan": [],
+    "missing_in_assessment": [],
+    "unknown_references": []
+  },
+  "summary": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0,
+    "not_applicable": 0,
+    "blocking_issues": 0
+  },
+  "repair": {
+    "required": false,
+    "action": "none",
+    "scope": [],
+    "max_attempts": 0,
+    "attempt": 0
+  },
+  "reviewer_notes": [
+    "候选备课包通过全部八类质量门",
+    "公开样例只与仓库自编演示材料对齐，不宣称对应真实出版社教材"
+  ]
+}

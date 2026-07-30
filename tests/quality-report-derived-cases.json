@@ -1,0 +1,54 @@
+[
+  {
+    "id": "review_only_fail_report",
+    "base_case": "duration_and_lo_failures",
+    "mutations": [
+      {
+        "path": ["repair_authorized"],
+        "value": false
+      },
+      {
+        "path": ["repair", "required"],
+        "value": false
+      },
+      {
+        "path": ["repair", "action"],
+        "value": "report_only"
+      },
+      {
+        "path": ["repair", "max_attempts"],
+        "value": 0
+      },
+      {
+        "path": ["repair", "attempt"],
+        "value": 0
+      },
+      {
+        "path": ["reviewer_notes"],
+        "value": ["用户要求只列问题，不自动修改候选教案"]
+      }
+    ]
+  },
+  {
+    "id": "repair_attempts_exhausted",
+    "base_case": "duration_and_lo_failures",
+    "mutations": [
+      {
+        "path": ["repair", "required"],
+        "value": false
+      },
+      {
+        "path": ["repair", "action"],
+        "value": "report_only"
+      },
+      {
+        "path": ["repair", "attempt"],
+        "value": 2
+      },
+      {
+        "path": ["reviewer_notes"],
+        "value": ["已达到2/2次修复上限，停止自动修改并报告剩余问题"]
+      }
+    ]
+  }
+]

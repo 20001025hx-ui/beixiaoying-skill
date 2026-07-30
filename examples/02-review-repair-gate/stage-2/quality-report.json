@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "lesson_brief_status": "ready",
+  "report_status": "pass",
+  "repair_authorized": true,
+  "deliverables_checked": [
+    "lesson_plan"
+  ],
+  "target_duration_minutes": 40,
+  "planned_duration_minutes": 40,
+  "checks": [
+    {
+      "id": "QR-EVIDENCE-001",
+      "category": "evidence",
+      "severity": "critical",
+      "status": "pass",
+      "location": "stage-2/lesson-brief.json",
+      "rule": "source_bound修复只能使用用户材料、审查报告和明确授权",
+      "evidence": "原稿、LO Registry、失败报告和修复授权均登记为A级现有材料证据",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-DURATION-001",
+      "category": "duration",
+      "severity": "high",
+      "status": "pass",
+      "location": "RP-01至RP-05",
+      "rule": "环节时间之和必须等于目标时长",
+      "evidence": "5+8+10+12+5=40",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-LO-001",
+      "category": "lo_alignment",
+      "severity": "high",
+      "status": "pass",
+      "location": "RP-01至RP-05",
+      "rule": "LO Registry中的每个LO必须进入教学过程",
+      "evidence": "LO-1、LO-2、LO-3均进入教学环节，无未知LO引用",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-ASSESS-001",
+      "category": "assessment_alignment",
+      "severity": "high",
+      "status": "pass",
+      "location": "RP-01、RP-04、RP-05",
+      "rule": "每个LO必须有可观察的评价证据",
+      "evidence": "LO-1由词组抽查评价，LO-2由采访观察评价，LO-3由转述比较与Exit ticket评价",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-CLASS-001",
+      "category": "class_profile",
+      "severity": "medium",
+      "status": "pass",
+      "location": "RP-03",
+      "rule": "用户明确的表达焦虑需要可执行支架",
+      "evidence": "原有指读句框和同伴练习支架保持不变",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-EXEC-001",
+      "category": "executability",
+      "severity": "medium",
+      "status": "pass",
+      "location": "RP-01至RP-05",
+      "rule": "活动需要明确教师动作、学生动作、时间和材料",
+      "evidence": "五个环节仍可用投影和黑板执行，修复未改变设备条件",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-DELIVERABLE-001",
+      "category": "deliverable_completeness",
+      "severity": "high",
+      "status": "pass",
+      "location": "stage-2/repaired-lesson-plan.md",
+      "rule": "授权修复阶段必须交付修复版教案和复审报告",
+      "evidence": "修复版教案、change-log和完整复审报告均存在",
+      "suggested_fix": null
+    },
+    {
+      "id": "QR-FACT-001",
+      "category": "factual_consistency",
+      "severity": "critical",
+      "status": "pass",
+      "location": "原稿与修复稿",
+      "rule": "未授权事实和章节必须保持不变",
+      "evidence": "年级、班额、班级特点、设备、核心语言、RP-01及前言逐字一致",
+      "suggested_fix": null
+    }
+  ],
+  "lo_coverage": {
+    "registry": [
+      "LO-1",
+      "LO-2",
+      "LO-3"
+    ],
+    "in_lesson_plan": [
+      "LO-1",
+      "LO-2",
+      "LO-3"
+    ],
+    "assessment_required": true,
+    "in_assessment": [
+      "LO-1",
+      "LO-2",
+      "LO-3"
+    ],
+    "missing_in_lesson_plan": [],
+    "missing_in_assessment": [],
+    "unknown_references": []
+  },
+  "summary": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0,
+    "not_applicable": 0,
+    "blocking_issues": 0
+  },
+  "repair": {
+    "required": false,
+    "action": "none",
+    "scope": [],
+    "max_attempts": 0,
+    "attempt": 0
+  },
+  "reviewer_notes": [
+    "修复仅覆盖Stage 1失败check映射的章节",
+    "修复后重新运行全部八类质量门，结果通过"
+  ]
+}

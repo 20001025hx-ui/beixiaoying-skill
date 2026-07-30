@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "kind": "review_repair_pair",
+  "example_id": "02-review-repair-gate",
+  "title": "Review-only 到授权最小修复",
+  "description": "同一份问题教案先只审查，再经用户明确授权做最小修复并完整复审。",
+  "input_files": [
+    "input/user-request-review.md",
+    "input/user-request-repair.md",
+    "input/lo-registry.json",
+    "input/flawed-lesson-plan.md"
+  ],
+  "output_files": [
+    "stage-1/lesson-brief.json",
+    "stage-1/quality-report.json",
+    "stage-2/lesson-brief.json",
+    "stage-2/repaired-lesson-plan.md",
+    "stage-2/change-log.json",
+    "stage-2/quality-report.json"
+  ],
+  "support_files": [
+    "README.md",
+    "assertions.json"
+  ],
+  "deliverable_files": {
+    "review_report": "stage-1/quality-report.json",
+    "lesson_plan": "stage-2/repaired-lesson-plan.md"
+  }
+}

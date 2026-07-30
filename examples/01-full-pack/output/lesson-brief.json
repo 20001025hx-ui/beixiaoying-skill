@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "mode": "full",
+  "status": "ready",
+  "content_policy": "textbook_aligned",
+  "subject": "小学英语",
+  "grade": "五年级",
+  "textbook": {
+    "publisher": "仓库自编演示材料",
+    "edition": "1.0",
+    "volume": "示例册"
+  },
+  "lesson_scope": {
+    "unit": "Demo Unit 1",
+    "part": "A Helpful Saturday",
+    "period": "第1课时",
+    "topic": "Weekend routines and frequency"
+  },
+  "duration_minutes": 40,
+  "lesson_type": "new_lesson",
+  "class_profile": {
+    "source": "user",
+    "level": "mixed",
+    "weaknesses": [
+      "部分学生不敢在全班面前开口",
+      "频率副词在句中的位置容易混淆"
+    ],
+    "support_needs": [
+      "提供可指读的句框",
+      "先同伴排练再邀请全班分享"
+    ],
+    "extension_needs": [
+      "比较两人的周六活动并说明异同"
+    ],
+    "class_tone": "mixed"
+  },
+  "equipment": [
+    "投影",
+    "黑板"
+  ],
+  "teacher_context": "unknown",
+  "deliverables": [
+    "lesson_plan",
+    "slide_plan",
+    "teacher_script",
+    "exercises",
+    "differentiation",
+    "homework"
+  ],
+  "evidence": [
+    {
+      "level": "A",
+      "source_type": "user_material",
+      "scope_type": "task_metadata",
+      "scope": "年级、班额、课时时长和交付物范围",
+      "citation": "input/user-request.md",
+      "verified": true
+    },
+    {
+      "level": "A",
+      "source_type": "user_material",
+      "scope_type": "textbook_content",
+      "scope": "演示文本、核心问答、活动词组和语用目的",
+      "citation": "input/source-material.md",
+      "verified": true
+    },
+    {
+      "level": "A",
+      "source_type": "user_material",
+      "scope_type": "class_profile",
+      "scope": "混合水平班、表达焦虑、提前完成者和设备约束",
+      "citation": "input/class-profile.json",
+      "verified": true
+    }
+  ],
+  "assumptions": [
+    "学生已接触常见周末活动词组",
+    "任务材料可投影或板书，不依赖一人一份打印"
+  ],
+  "open_questions": []
+}

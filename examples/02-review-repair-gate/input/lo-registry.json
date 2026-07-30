@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "02-review-repair-gate",
+  "objectives": [
+    {
+      "id": "LO-1",
+      "outcome": "学生能够识别并说出六个课后活动词组。",
+      "success_criteria": "六个活动词组至少正确识别5个。",
+      "teaching_anchors": [
+        "六个词组",
+        "活动词组"
+      ],
+      "assessment_anchors": [
+        "六个词组",
+        "词组的识别"
+      ]
+    },
+    {
+      "id": "LO-2",
+      "outcome": "学生能够用核心问答完成三轮同伴采访。",
+      "success_criteria": "问句和回答完整，三轮采访至少完成两轮。",
+      "teaching_anchors": [
+        "两轮问答",
+        "采访同伴"
+      ],
+      "assessment_anchors": [
+        "完整问句",
+        "完整问答",
+        "两轮以上互动"
+      ]
+    },
+    {
+      "id": "LO-3",
+      "outcome": "学生能够用三句话转述同伴的课后安排并指出一处异同。",
+      "success_criteria": "活动信息准确，包含频率表达和一处比较。",
+      "teaching_anchors": [
+        "三句话转述",
+        "一处相同或不同"
+      ],
+      "assessment_anchors": [
+        "活动信息",
+        "一处比较"
+      ]
+    }
+  ]
+}

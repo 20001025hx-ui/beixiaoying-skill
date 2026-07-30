@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source_report": "stage-1/quality-report.json",
+  "repairs": [
+    {
+      "check_id": "QR-DURATION-001",
+      "sections": [
+        "RP-02",
+        "RP-03"
+      ],
+      "change": "Presentation从10分钟压缩为8分钟，Controlled practice从12分钟压缩为10分钟。"
+    },
+    {
+      "check_id": "QR-LO-001",
+      "sections": [
+        "RP-04"
+      ],
+      "change": "在Pair survey后加入同伴转述与异同比较，使LO-3进入教学过程。"
+    },
+    {
+      "check_id": "QR-ASSESS-001",
+      "sections": [
+        "RP-04",
+        "RP-05"
+      ],
+      "change": "为LO-2和LO-3增加可观察评价，并将总结改为覆盖三个LO的Exit ticket。"
+    }
+  ],
+  "unchanged_sections": [
+    "__preamble__",
+    "RP-01"
+  ]
+}

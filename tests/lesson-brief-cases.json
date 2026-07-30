@@ -1,0 +1,297 @@
+[
+  {
+    "id": "full_lesson_missing_profile_and_text",
+    "prompt": "人教版三年级上册 Unit 3 Food，帮我出备课",
+    "expected_first_action": "一次性询问学情3问，同时不把教材具体内容当成已核实事实",
+    "expected_brief": {
+      "schema_version": "1.0",
+      "mode": "full",
+      "status": "blocked",
+      "content_policy": "textbook_aligned",
+      "subject": "小学英语",
+      "grade": "三年级",
+      "textbook": {
+        "publisher": "PEP 人教版",
+        "edition": null,
+        "volume": "上册"
+      },
+      "lesson_scope": {
+        "unit": "Unit 3 Food",
+        "part": null,
+        "period": null,
+        "topic": "Food"
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "unknown",
+        "level": "unknown",
+        "weaknesses": [],
+        "support_needs": [],
+        "extension_needs": [],
+        "class_tone": "unknown"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["teaching_pack"],
+      "evidence": [
+        {
+          "level": "A",
+          "source_type": "user_material",
+          "scope_type": "task_metadata",
+          "scope": "教材版本、年级、册别、单元名称",
+          "citation": "用户消息",
+          "verified": true
+        },
+        {
+          "level": "D",
+          "source_type": "unverified",
+          "scope_type": "textbook_content",
+          "scope": "具体课文、词汇、句型和课时结构",
+          "citation": null,
+          "verified": false
+        }
+      ],
+      "assumptions": [
+        "课时时长暂按40分钟",
+        "不假设教室有投影或打印条件"
+      ],
+      "open_questions": [
+        "请一次性补充班级基础、课时情况和课堂设备",
+        "请上传教材原文，或授权搜索权威来源"
+      ]
+    }
+  },
+  {
+    "id": "quick_lesson_safe_defaults",
+    "prompt": "PEP三年级上册 Unit 4 We love animals，快速备课",
+    "expected_first_action": "不追问学情和资源下载，展示默认值与教材证据等级后生成安全初稿",
+    "expected_brief": {
+      "schema_version": "1.0",
+      "mode": "quick",
+      "status": "draft",
+      "content_policy": "generic_framework",
+      "subject": "小学英语",
+      "grade": "三年级",
+      "textbook": {
+        "publisher": "PEP 人教版",
+        "edition": null,
+        "volume": "上册"
+      },
+      "lesson_scope": {
+        "unit": "Unit 4 We love animals",
+        "part": null,
+        "period": null,
+        "topic": "We love animals"
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "default",
+        "level": "intermediate",
+        "weaknesses": [],
+        "support_needs": [],
+        "extension_needs": [],
+        "class_tone": "unknown"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["lesson_plan", "slide_plan"],
+      "evidence": [
+        {
+          "level": "A",
+          "source_type": "user_material",
+          "scope_type": "task_metadata",
+          "scope": "教材版本、年级、册别、单元名称",
+          "citation": "用户消息",
+          "verified": true
+        },
+        {
+          "level": "D",
+          "source_type": "unverified",
+          "scope_type": "textbook_content",
+          "scope": "具体课文、词汇、句型和课时结构",
+          "citation": null,
+          "verified": false
+        }
+      ],
+      "assumptions": [
+        "课时时长按40分钟",
+        "班级按中等水平",
+        "不依赖投影、白板或打印材料"
+      ],
+      "open_questions": [
+        "可上传教材原文以生成教材对齐版本；当前先生成通用结构初稿"
+      ]
+    }
+  },
+  {
+    "id": "single_plan_and_script",
+    "prompt": "外研版四年级上册 Module 3，帮我出教案+逐字稿",
+    "expected_first_action": "识别单项生成，只补课时范围与教材证据，不展示套餐或强制搜索",
+    "expected_brief": {
+      "schema_version": "1.0",
+      "mode": "single",
+      "status": "blocked",
+      "content_policy": "textbook_aligned",
+      "subject": "小学英语",
+      "grade": "四年级",
+      "textbook": {
+        "publisher": "外研版",
+        "edition": null,
+        "volume": "上册"
+      },
+      "lesson_scope": {
+        "unit": "Module 3",
+        "part": null,
+        "period": null,
+        "topic": null
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "default",
+        "level": "intermediate",
+        "weaknesses": [],
+        "support_needs": [],
+        "extension_needs": [],
+        "class_tone": "unknown"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["lesson_plan", "teacher_script"],
+      "evidence": [
+        {
+          "level": "A",
+          "source_type": "user_material",
+          "scope_type": "task_metadata",
+          "scope": "教材版本、年级、册别、模块号",
+          "citation": "用户消息",
+          "verified": true
+        },
+        {
+          "level": "D",
+          "source_type": "unverified",
+          "scope_type": "textbook_content",
+          "scope": "具体单元、课时、课文、词汇和句型",
+          "citation": null,
+          "verified": false
+        }
+      ],
+      "assumptions": [
+        "课时时长按40分钟",
+        "班级按中等水平",
+        "不依赖专用设备"
+      ],
+      "open_questions": [
+        "请确认具体 Unit、Part 或课时",
+        "请上传教材内容，或接受不依赖具体课文事实的通用框架"
+      ]
+    }
+  },
+  {
+    "id": "adapt_from_user_material",
+    "prompt": "按我上传的教案，把操练环节改成适合安静班的活动，其他部分不动",
+    "simulated_material": "用户已上传 PEP 四年级上册 Unit 5 My clothes Part A 第1课时教案，包含LO和完整教学流程",
+    "expected_first_action": "登记上传材料范围，仅修改操练环节并做一致性检查",
+    "expected_brief": {
+      "schema_version": "1.0",
+      "mode": "adapt",
+      "status": "ready",
+      "content_policy": "source_bound",
+      "subject": "小学英语",
+      "grade": "四年级",
+      "textbook": {
+        "publisher": "PEP 人教版",
+        "edition": null,
+        "volume": "上册"
+      },
+      "lesson_scope": {
+        "unit": "Unit 5 My clothes",
+        "part": "Part A",
+        "period": "第1课时",
+        "topic": "My clothes"
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "user",
+        "level": "unknown",
+        "weaknesses": [],
+        "support_needs": ["降低公开抢答频率", "提供结构化同伴练习"],
+        "extension_needs": [],
+        "class_tone": "quiet"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["activities"],
+      "evidence": [
+        {
+          "level": "A",
+          "source_type": "user_material",
+          "scope_type": "existing_artifact",
+          "scope": "上传教案中的教材范围、LO和教学流程",
+          "citation": "用户上传教案",
+          "verified": true
+        }
+      ],
+      "assumptions": [
+        "保留原教案未指定修改的部分",
+        "课时时长沿用原教案；示例值为40分钟"
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "id": "review_existing_plan",
+    "prompt": "检查我上传的教案，先只列问题，不要重写",
+    "simulated_material": "用户已上传 PEP 五年级上册 Unit 5 There is a big bed Part B 第4课时完整教案",
+    "expected_first_action": "识别审查模式，仅输出问题报告，不重写教案",
+    "expected_brief": {
+      "schema_version": "1.0",
+      "mode": "review",
+      "status": "ready",
+      "content_policy": "review_only",
+      "subject": "小学英语",
+      "grade": "五年级",
+      "textbook": {
+        "publisher": "PEP 人教版",
+        "edition": null,
+        "volume": "上册"
+      },
+      "lesson_scope": {
+        "unit": "Unit 5 There is a big bed",
+        "part": "Part B",
+        "period": "第4课时",
+        "topic": "Home"
+      },
+      "duration_minutes": 40,
+      "lesson_type": "unknown",
+      "class_profile": {
+        "source": "unknown",
+        "level": "unknown",
+        "weaknesses": [],
+        "support_needs": [],
+        "extension_needs": [],
+        "class_tone": "unknown"
+      },
+      "equipment": [],
+      "teacher_context": "unknown",
+      "deliverables": ["review_report"],
+      "evidence": [
+        {
+          "level": "A",
+          "source_type": "user_material",
+          "scope_type": "existing_artifact",
+          "scope": "上传教案全文",
+          "citation": "用户上传教案",
+          "verified": true
+        }
+      ],
+      "assumptions": [
+        "课时时长未提取前暂按40分钟校验"
+      ],
+      "open_questions": []
+    }
+  }
+]
